@@ -1,0 +1,7 @@
+{
+  "name": "Remix: New exam hacks of NCTB Study Buddy 9-10 (BD)",
+  "description": "A real-time AI study assistant for Bangladesh Class 9 & 10 students using Gemini to provide step-by-step solutions and explanations in Bangla.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
